@@ -1,0 +1,12 @@
+[Unit]
+Description=x11vnc server
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/x11vnc -display :0 -auth /run/user/nvidia/gdm/Xauthority -forever -loop -noxdamage -repeat -rfbauth /home/nvidia/.vnc/passwd -rfbport 5900 -shared
+User=nvidia
+Group=nvidia
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

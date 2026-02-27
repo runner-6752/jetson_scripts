@@ -1,4 +1,4 @@
----
+
 ### 修改日志
 	•	✅ 去掉无用变量：你原来的 float *d; cudaMalloc(&d, sz); 没用，已删除
 	•	✅ host 内存用 std::vector：自动释放，不怕漏 free()

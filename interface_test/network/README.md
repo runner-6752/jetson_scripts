@@ -4,6 +4,7 @@ UDP Loss Test Script (udp_loss_test_with_json.sh)
 A UDP packet loss stress test script based on iperf3, with automatic bandwidth ramp-up, JSON logging, and loss statistics summary.
 
 Designed for:
+
 	- Network stability validation
 	- NIC stress testing
 	- Burn-in testing
@@ -15,6 +16,7 @@ Designed for:
 📌 Overview
 
 This script:
+
 	- Performs multiple rounds of UDP tests
 	- Automatically increases bandwidth from 100M → 1000M
 	- Uses iperf3 --json for structured output
@@ -27,6 +29,7 @@ This script:
 🔧 Requirements
 
 The following tools must be installed:
+
 	- iperf3
 	- ethtool
 	- jq
@@ -161,6 +164,7 @@ Test before shipping network-enabled devices.
 3️⃣ Jetson Bring-up
 
 Validate Ethernet performance after:
+
 	- Kernel upgrade
 	- Driver update
 	- BSP modification
@@ -191,6 +195,7 @@ Install required packages.
 Test fails immediately
 
 Check:
+
 	- Server is running
 	- IP reachable
 	- Correct network interface
@@ -201,6 +206,7 @@ Check:
 🧠 Design Philosophy
 
 This script emphasizes:
+
 	- Structured logging
 	- Automated bandwidth stepping
 	- Quantitative loss measurement

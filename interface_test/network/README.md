@@ -67,7 +67,7 @@ Basic usage
 ```bash
 chmod +x udp_loss_test_with_json.sh
 ./udp_loss_test_with_json.sh 192.168.1.100
-```bash
+```
 
 ---
 

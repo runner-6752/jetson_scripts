@@ -128,9 +128,9 @@ iperf3_result_round_2.json
 ```
 
 This ensures:
-	- Reproducibility
-	- Per-round traceability
-	- Easy post-analysis
+- Reproducibility
+- Per-round traceability
+- Easy post-analysis
 
 ---
 

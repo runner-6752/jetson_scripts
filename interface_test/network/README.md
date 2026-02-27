@@ -1,6 +1,3 @@
-下面是为你这个脚本 udp_loss_test_with_json.sh 写的一份专业 README，可直接保存为 README.md 使用。
-
----
 
 UDP Loss Test Script (udp_loss_test_with_json.sh)
 
@@ -37,8 +34,9 @@ The following tools must be installed:
 
 Install on Ubuntu:
 
+```bash
 sudo apt install iperf3 ethtool jq bc
-
+```
 
 ---
 🖥 Test Topology
@@ -46,12 +44,14 @@ sudo apt install iperf3 ethtool jq bc
 You must run an iperf3 server on the remote machine first.
 
 On the server:
-
+```bash
 iperf3 -s -u
+```
 
 On the client (where this script runs):
-
+```bash
 ./udp_loss_test_with_json.sh <server_ip>
+```
 
 If no IP is provided, the default is:
 
@@ -64,9 +64,10 @@ If no IP is provided, the default is:
 
 Basic usage
 
+```bash
 chmod +x udp_loss_test_with_json.sh
 ./udp_loss_test_with_json.sh 192.168.1.100
-
+```bash
 
 ---
 
@@ -118,8 +119,9 @@ Each round:
 📁 Log Output Structure
 
 Logs are saved under:
-
+```bash
 ./logs/YYYYMMDD_HHMMSS/
+```bash
 
 Inside the directory:
 

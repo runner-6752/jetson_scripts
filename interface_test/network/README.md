@@ -173,9 +173,9 @@ Validate Ethernet performance after:
 	- Disable power saving if needed.
 	- On embedded systems, consider:
 
+```bash
 sudo jetson_clocks
-
-
+```
 	- Ensure firewall allows UDP traffic.
 
 ---

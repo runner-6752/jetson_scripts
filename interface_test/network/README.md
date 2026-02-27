@@ -4,33 +4,33 @@ UDP Loss Test Script (udp_loss_test_with_json.sh)
 A UDP packet loss stress test script based on iperf3, with automatic bandwidth ramp-up, JSON logging, and loss statistics summary.
 
 Designed for:
-	•	Network stability validation
-	•	NIC stress testing
-	•	Burn-in testing
-	•	Production network verification
-	•	Jetson / embedded system throughput validation
+	- Network stability validation
+	- NIC stress testing
+	- Burn-in testing
+	- Production network verification
+	- Jetson / embedded system throughput validation
 
 ---
 
 📌 Overview
 
 This script:
-	•	Performs multiple rounds of UDP tests
-	•	Automatically increases bandwidth from 100M → 1000M
-	•	Uses iperf3 --json for structured output
-	•	Parses packet statistics using jq
-	•	Calculates per-round and average packet loss rate
-	•	Saves detailed logs and JSON results
+	- Performs multiple rounds of UDP tests
+	- Automatically increases bandwidth from 100M → 1000M
+	- Uses iperf3 --json for structured output
+	- Parses packet statistics using jq
+	- Calculates per-round and average packet loss rate
+	- Saves detailed logs and JSON results
 
 ---
 
 🔧 Requirements
 
 The following tools must be installed:
-	•	iperf3
-	•	ethtool
-	•	jq
-	•	bc
+	- iperf3
+	- ethtool
+	- jq
+	- bc
 
 Install on Ubuntu:
 
@@ -105,14 +105,14 @@ Round	Bandwidth
 12	1000M
 
 Each round:
-	•	Runs UDP iperf3 test
-	•	Saves full JSON result
-	•	Extracts:
-	•	Total packets sent
-	•	Lost packets
-	•	Packet loss rate (%)
-	•	Logs results
-	•	Computes overall average loss
+	- Runs UDP iperf3 test
+	- Saves full JSON result
+	- Extracts:
+	- Total packets sent
+	- Lost packets
+	- Packet loss rate (%)
+	- Logs results
+	- Computes overall average loss
 
 ---
 
@@ -131,9 +131,9 @@ iperf3_result_round_2.json
 ...
 
 This ensures:
-	•	Reproducibility
-	•	Per-round traceability
-	•	Easy post-analysis
+	- Reproducibility
+	- Per-round traceability
+	- Easy post-analysis
 
 ---
 
@@ -161,22 +161,22 @@ Test before shipping network-enabled devices.
 3️⃣ Jetson Bring-up
 
 Validate Ethernet performance after:
-	•	Kernel upgrade
-	•	Driver update
-	•	BSP modification
-	•	PHY configuration changes
+	- Kernel upgrade
+	- Driver update
+	- BSP modification
+	PHY configuration changes
 
 ---
 
 ⚠️ Notes
-	•	Ensure server machine can handle high UDP bandwidth.
-	•	Disable power saving if needed.
-	•	On embedded systems, consider:
+	- Ensure server machine can handle high UDP bandwidth.
+	- Disable power saving if needed.
+	- On embedded systems, consider:
 
 sudo jetson_clocks
 
 
-	•	Ensure firewall allows UDP traffic.
+	- Ensure firewall allows UDP traffic.
 
 ---
 
@@ -191,18 +191,18 @@ Install required packages.
 Test fails immediately
 
 Check:
-	•	Server is running
-	•	IP reachable
-	•	Correct network interface
-	•	Firewall rules
+	- Server is running
+	- IP reachable
+	- Correct network interface
+	- Firewall rules
 
 ---
 
 🧠 Design Philosophy
 
 This script emphasizes:
-	•	Structured logging
-	•	Automated bandwidth stepping
-	•	Quantitative loss measurement
-	•	Minimal manual intervention
-	•	Suitable for automated validation pipelines
+	- Structured logging
+	- Automated bandwidth stepping
+	- Quantitative loss measurement
+	- Minimal manual intervention
+	- Suitable for automated validation pipelines

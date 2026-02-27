@@ -16,13 +16,12 @@ Designed for:
 📌 Overview
 
 This script:
-
-	- Performs multiple rounds of UDP tests
-	- Automatically increases bandwidth from 100M → 1000M
-	- Uses iperf3 --json for structured output
-	- Parses packet statistics using jq
-	- Calculates per-round and average packet loss rate
-	- Saves detailed logs and JSON results
+- Performs multiple rounds of UDP tests
+- Automatically increases bandwidth from 100M → 1000M
+- Uses iperf3 --json for structured output
+- Parses packet statistics using jq
+- Calculates per-round and average packet loss rate
+- Saves detailed logs and JSON results
 
 ---
 

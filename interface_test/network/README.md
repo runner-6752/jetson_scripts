@@ -57,8 +57,7 @@ If no IP is provided, the default is:
 
 10.27.133.130
 
-
-⸻
+---
 
 🚀 Usage
 
@@ -70,7 +69,6 @@ chmod +x udp_loss_test_with_json.sh
 ```
 
 ---
-
 ⚙️ Script Parameters (Internal Defaults)
 
 You can modify these in the script:
@@ -124,11 +122,11 @@ Logs are saved under:
 ```
 
 Inside the directory:
-
+```bash
 udp_loss_YYYYMMDD_HHMMSS.log
 iperf3_result_round_1.json
 iperf3_result_round_2.json
-...
+```
 
 This ensures:
 	- Reproducibility
@@ -138,14 +136,13 @@ This ensures:
 ---
 
 📈 Example Output
-
+```text
 网口 enp3s0 速率为 1000 Mbps
 - 第 1 轮：发送 4500000 包，丢失 0 包，丢包率 0.00%
 - 第 2 轮：发送 9000000 包，丢失 10 包，丢包率 0.01%
 ...
 平均丢包率：0.02%
-
-
+```
 ---
 
 🧪 Typical Use Cases
@@ -161,11 +158,10 @@ Test before shipping network-enabled devices.
 3️⃣ Jetson Bring-up
 
 Validate Ethernet performance after:
-
-	- Kernel upgrade
-	- Driver update
-	- BSP modification
-	PHY configuration changes
+- Kernel upgrade
+- Driver update
+- BSP modification
+- PHY configuration changes
 
 ---
 

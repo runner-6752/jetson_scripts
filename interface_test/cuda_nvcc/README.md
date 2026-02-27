@@ -1,6 +1,6 @@
 
 ### 修改日志
-	•	✅ 去掉无用变量：你原来的 float *d; cudaMalloc(&d, sz); 没用，已删除
+	•	✅ 去掉无用变量：原来的 float *d; cudaMalloc(&d, sz); 没用，已删除
 	•	✅ host 内存用 std::vector：自动释放，不怕漏 free()
 	•	✅ 可配置参数：./a.out 1048576 256 方便在 Jetson 上压测
 	•	✅ 计时：用 CUDA events 给 kernel 计时

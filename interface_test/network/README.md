@@ -4,7 +4,6 @@ UDP Loss Test Script (udp_loss_test_with_json.sh)
 A UDP packet loss stress test script based on iperf3, with automatic bandwidth ramp-up, JSON logging, and loss statistics summary.
 
 Designed for:
-
 - Network stability validation
 - NIC stress testing
 - Burn-in testing
@@ -28,11 +27,10 @@ This script:
 🔧 Requirements
 
 The following tools must be installed:
-
-	- iperf3
-	- ethtool
-	- jq
-	- bc
+- iperf3
+- ethtool
+- jq
+- bc
 
 Install on Ubuntu:
 
@@ -142,8 +140,8 @@ This ensures:
 📈 Example Output
 
 网口 enp3s0 速率为 1000 Mbps
-第 1 轮：发送 4500000 包，丢失 0 包，丢包率 0.00%
-第 2 轮：发送 9000000 包，丢失 10 包，丢包率 0.01%
+- 第 1 轮：发送 4500000 包，丢失 0 包，丢包率 0.00%
+- 第 2 轮：发送 9000000 包，丢失 10 包，丢包率 0.01%
 ...
 平均丢包率：0.02%
 
@@ -172,14 +170,13 @@ Validate Ethernet performance after:
 ---
 
 ⚠️ Notes
-	- Ensure server machine can handle high UDP bandwidth.
-	- Disable power saving if needed.
-	- On embedded systems, consider:
-
-```bash
-sudo jetson_clocks
-```
-	- Ensure firewall allows UDP traffic.
+- Ensure server machine can handle high UDP bandwidth.
+- Disable power saving if needed.
+- On embedded systems, consider:
+	```bash
+	sudo jetson_clocks
+	```
+- Ensure firewall allows UDP traffic.
 
 ---
 
@@ -194,20 +191,18 @@ Install required packages.
 Test fails immediately
 
 Check:
-
-	- Server is running
-	- IP reachable
-	- Correct network interface
-	- Firewall rules
+- Server is running
+- IP reachable
+- Correct network interface
+- Firewall rules
 
 ---
 
 🧠 Design Philosophy
 
 This script emphasizes:
-
-	- Structured logging
-	- Automated bandwidth stepping
-	- Quantitative loss measurement
-	- Minimal manual intervention
-	- Suitable for automated validation pipelines
+- Structured logging
+- Automated bandwidth stepping
+- Quantitative loss measurement
+- Minimal manual intervention
+- Suitable for automated validation pipelines

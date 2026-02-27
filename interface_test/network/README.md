@@ -82,9 +82,9 @@ NET_IFACE	enp3s0	Network interface to check link speed
 ⚠️ Important:
 
 You may need to change:
-
+```text
 NET_IFACE="enp3s0"
-
+```
 to match your actual NIC name (check using ip a).
 
 ---
@@ -103,15 +103,14 @@ Round	Bandwidth
 12	1000M
 
 Each round:
-	- Runs UDP iperf3 test
-	- Saves full JSON result
-	- Extracts:
-	- Total packets sent
-	- Lost packets
-	- Packet loss rate (%)
-	- Logs results
-	- Computes overall average loss
-
+- Runs UDP iperf3 test
+- Saves full JSON result
+- Extracts:
+- Total packets sent
+- Lost packets
+- Packet loss rate (%)
+- Logs results
+- Computes overall average loss
 ---
 
 📁 Log Output Structure

@@ -121,7 +121,7 @@ Each round:
 Logs are saved under:
 ```bash
 ./logs/YYYYMMDD_HHMMSS/
-```bash
+```
 
 Inside the directory:
 

@@ -5,11 +5,11 @@ A UDP packet loss stress test script based on iperf3, with automatic bandwidth r
 
 Designed for:
 
-	- Network stability validation
-	- NIC stress testing
-	- Burn-in testing
-	- Production network verification
-	- Jetson / embedded system throughput validation
+- Network stability validation
+- NIC stress testing
+- Burn-in testing
+- Production network verification
+- Jetson / embedded system throughput validation
 
 ---
 

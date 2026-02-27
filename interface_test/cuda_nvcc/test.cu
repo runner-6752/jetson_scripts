@@ -1,4 +1,4 @@
-// test_v2.cu
+// test.cu
 #include <cstdio>
 #include <cstdlib>
 #include <vector>

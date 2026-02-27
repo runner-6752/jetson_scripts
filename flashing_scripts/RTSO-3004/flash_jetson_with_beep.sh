@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Author: 贾林涛(jialintao27@outlook.com)
-# Version: V1.5.0
+# Version: V1.6.0
 #
 
 # flash_jetson_with_beep.sh

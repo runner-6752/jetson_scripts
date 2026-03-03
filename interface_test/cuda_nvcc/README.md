@@ -1,6 +1,6 @@
 
+### 配置nvcc环境变量
 ```bash
-
 #打开~/.bashrc
 sudo vim ~/.bashrc
 #在文本末输入如下代码：
@@ -10,9 +10,10 @@ export CUDA_HOME=/usr/local/cuda
 #更新环境变量配置
 source ~/.bashrc
 
-查看cuda版本
+# 查看cuda版本
 nvcc -V
 ```
+---
 
 
 ### 修改日志

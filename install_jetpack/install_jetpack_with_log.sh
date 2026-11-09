@@ -104,7 +104,7 @@ apt-mark showhold || true
 log "[3/5] 执行 JetPack 安装"
 export DEBIAN_FRONTEND=noninteractive
 
-# killall -9 packagekitd
+killall -q -9 packagekitd || true
 
 # 安装jetpack，R39.2.0特殊处理
 if grep -qE '^# R39 \(release\), REVISION: *2\.0,' /etc/nv_tegra_release; then

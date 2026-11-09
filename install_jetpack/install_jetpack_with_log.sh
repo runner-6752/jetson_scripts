@@ -109,7 +109,7 @@ killall -q -9 packagekitd || true
 # 安装jetpack，R39.2.0特殊处理
 if grep -qE '^# R39 \(release\), REVISION: *2\.0,' /etc/nv_tegra_release; then
     # R39.2.0 版本： 执行脚本安装jetpack
-    ./install-jetpack-keep-bsp.sh
+    bash ./install-jetpack-keep-bsp.sh
     log "WARNING: 检测到系统版本为R39.2.0, 脚本安装jetpack"
 else
     apt-get update

@@ -47,7 +47,7 @@ while true; do
     echo "SN 号无效：必须全部为数字，请重新输入。" >&2
 done
 
-VERSION_INFO=$(< /etc/nv_tegra_release)
+VERSION_INFO=$(head -n 1 /etc/nv_tegra_release | cut -d ',' -f 1,2)
 
 TIMESTAMP="$(date '+%Y%m%d_%H%M%S')"
 BACKUP_DIR="${BACKUP_ROOT}"
@@ -109,13 +109,14 @@ killall -q -9 packagekitd || true
 # 安装jetpack，R39.2.0特殊处理
 if grep -qE '^# R39 \(release\), REVISION: *2\.0,' /etc/nv_tegra_release; then
     # R39.2.0 版本： 执行脚本安装jetpack
-    log "WARNING: 检测到系统版本为R39.2.0, 脚本安装jetpack"
+    log "WARNING: 检测到系统版本为R39.2.0, 使用脚本安装jetpack"
     bash ./install-jetpack-keep-bsp.sh
 else
+    log "系统版本为: ${VERSION_INFO}, 使用命令行安装jetpack"
     apt-get update
     apt-get install -y nvidia-jetpack
 fi 
-log "JetPack 安装命令执行完成"
+log "JetPack 安装完成"
 
 log "[4/5] 记录安装后的 NVIDIA L4T 软件包版本"
 echo "---------------- 安装后：dpkg -l | grep -i nvidia-l4t ----------------"
@@ -144,7 +145,7 @@ log "JetPack 安装及 L4T 软件包 hold 操作完成"
 log "SN: ${SN}"
 log "备份目录: ${BACKUP_DIR}"
 
-VERSION_INFO=$(< /etc/nv_tegra_release)
+VERSION_INFO=$(head -n 1 /etc/nv_tegra_release)
 if grep -qE '^# R38 \(release\), REVISION: *2\.(0|1),' /etc/nv_tegra_release; then
     cp -a "${BACKUP_DIR}/boot/Image"                    /boot/ 
     cp -a "${BACKUP_DIR}/boot/extlinux/extlinux.conf"   /boot/extlinux/

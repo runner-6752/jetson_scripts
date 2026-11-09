@@ -103,8 +103,8 @@ apt-mark showhold || true
 
 log "[3/5] 执行 JetPack 安装"
 export DEBIAN_FRONTEND=noninteractive
-killall -9 packagekitd
-apt update
+
+# killall -9 packagekitd
 
 # 安装jetpack，R39.2.0特殊处理
 if grep -qE '^# R39 \(release\), REVISION: *2\.0,' /etc/nv_tegra_release; then
@@ -112,6 +112,7 @@ if grep -qE '^# R39 \(release\), REVISION: *2\.0,' /etc/nv_tegra_release; then
     ./install-jetpack-keep-bsp.sh
     log "WARNING: 检测到系统版本为R39.2.0, 脚本安装jetpack"
 else
+    apt-get update
     apt-get install -y nvidia-jetpack
 fi 
 log "JetPack 安装命令执行完成"

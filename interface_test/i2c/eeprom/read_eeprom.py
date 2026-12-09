@@ -2,11 +2,11 @@
 import time
 from smbus2 import SMBus, i2c_msg
 
-BUS_NUMBER = 7        # /dev/i2c-7; change as needed
-DEVICE_ADDR = 0x50 # eeprom device address 
+BUS_NUMBER = 7          # /dev/i2c-7; change as needed
+DEVICE_ADDR = 0x50      # eeprom device address 
 START_ADDR = 0x00
 READ_LENGTH = 12
-INTERVAL = 1.0        # seconds between reads
+INTERVAL = 1.0          # seconds between reads
 
 
 def main():

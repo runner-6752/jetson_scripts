@@ -1,8 +1,6 @@
 ```bash
 sudo modprobe option
 sudo -s
-#RM500U-CN
-#sudo echo 2c7c 0900 > /sys/bus/usb-serial/drivers/option1/new_id
 #RM520N-CN
 sudo echo 2c7c 0801 > /sys/bus/usb-serial/drivers/option1/new_id
 
@@ -19,8 +17,6 @@ echo -e "AT+QCFG=\"ethernet\",1\r\n" > /dev/ttyUSB2
 4、断电重启系统，使设置生效（以上可只设置一次）
 sudo modprobe option
 sudo -s
-#RM500U-CN
-sudo echo 2c7c 0900 > /sys/bus/usb-serial/drivers/option1/new_id
 #RM520N-CN
 sudo echo 2c7c 0801 > /sys/bus/usb-serial/drivers/option1/new_id
 
